@@ -1,0 +1,7 @@
+# 내 PC의 ~/.ssh/config에 추가합니다.
+# Windows: C:\Users\윈도우사용자명\.ssh\config
+# 아래 User를 발급받은 본인 서버 아이디로 바꾸세요.
+Host tabularasa
+    HostName 203.252.136.17
+    Port 22222
+    User 본인아이디
